@@ -4,3 +4,6 @@ eier
 bier
 mehl
 weizenbier
+apfel
+birnen
+bananen
