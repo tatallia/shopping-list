@@ -3,7 +3,5 @@ banane
 butter
 milch
 eier
-bier
 mehl
 schokolade
-erdeere
