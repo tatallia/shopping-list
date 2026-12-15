@@ -6,4 +6,3 @@ eier
 bier
 mehl
 schokolade
-kiwi
