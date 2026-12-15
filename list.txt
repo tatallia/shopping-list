@@ -5,5 +5,5 @@ milch
 eier
 bier
 mehl
-wein
+w
 schokolade
