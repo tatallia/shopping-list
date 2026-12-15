@@ -5,5 +5,5 @@ milch
 eier
 bier
 mehl
-weizenbier
 schokolade
+kiwi
